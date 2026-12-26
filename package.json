@@ -1,0 +1,17 @@
+{
+  "name": "sakubukti",
+  "version": "0.1.0",
+  "description": "Milestone escrow for Indonesian clipper campaigns on Stellar testnet",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "commonjs"
+}

@@ -1,0 +1,27 @@
+
+> sakubukti@0.1.0 demo
+> node src/demo.js
+
+Funding testnet accounts via friendbot...
+brand    GDO375BSYNEZY2DNS3JWOFT2JIUDVYC34RHL7OKM5VO5PRKKCBTVYLFH
+verifier GCAAHBNT57S2SSQDD4L4VNVF7ZBMSSTZFESLRERECFOJCE4BBHEXGW2U
+clipper  GBM3VYR2FKU3FGYKK7KJD6NY6IDPKR4L5RKZIZFD6MJS2QCBVMFD322F
+
+Escrow funded+locked 2-of-2: GDW2KXLH7EOKDS27T4AYLKPWC5UXUMWFJSFJ4QMQ2RJ4PIYQ2XUVERE5
+  fund tx: 7d63b19028ad71b4aece3ecf9d5ebde29c34310414586047c8f3e5c6c5742374
+  lock tx: c117e04e0b0a383d615f1fbe2ef671d92900c205164f07769369bf131955729b
+  escrow balance: 27.9999800 XLM (testnet)
+
+Proof anchored: 1540 views (milestone 1000)
+  proof sha256: e6ff84cc9da9e5b593b4846a069e8864f0c5ec85adee18f7d86c2428c8e45e22
+  proof tx:     6008bfff881e97f0a0d673162924340a31319ac8fba41908dbb630fa43e7cab5
+
+Released with brand+verifier signatures: d7ab984b1c88c32feda81059a82507243c81d9fbdb49c1fa1b4d212d6901edd5
+Clipper balance: 9999.9999900 -> 10024.9999900 XLM (testnet)
+Final state: released
+
+Verify on Stellar Expert (testnet):
+ https://stellar.expert/explorer/testnet/tx/7d63b19028ad71b4aece3ecf9d5ebde29c34310414586047c8f3e5c6c5742374
+ https://stellar.expert/explorer/testnet/tx/c117e04e0b0a383d615f1fbe2ef671d92900c205164f07769369bf131955729b
+ https://stellar.expert/explorer/testnet/tx/6008bfff881e97f0a0d673162924340a31319ac8fba41908dbb630fa43e7cab5
+ https://stellar.expert/explorer/testnet/tx/d7ab984b1c88c32feda81059a82507243c81d9fbdb49c1fa1b4d212d6901edd5
